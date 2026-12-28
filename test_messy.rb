@@ -1,4 +1,3 @@
-def add(a,b)
-  x = a + b
-  return x
+def add(a, b)
+  a + b
 end

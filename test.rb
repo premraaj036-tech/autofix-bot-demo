@@ -3,16 +3,15 @@ class Greeter
     @name = name
   end
 
-  def greet()
-    message = "Hello, " + @name
-    return message
+  def greet
+    'Hello, ' + @name
   end
 
   def shout
-    greet().upcase + "!!!"
+    greet.upcase + '!!!'
   end
 end
 
-g = Greeter.new("World")
-puts g.greet()
+g = Greeter.new('World')
+puts g.greet
 puts g.shout
