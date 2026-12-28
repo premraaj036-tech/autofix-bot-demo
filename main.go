@@ -31,4 +31,5 @@ func main() {
 	s := strings.ToUpper("test")
 	fmt.Println(s)
 }
+
 // retest with fixed golangci-lint v2
