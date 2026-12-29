@@ -1,6 +1,8 @@
 import java.util.*
 
-class Greeter(val name: String) {
+class Greeter(
+    val name: String,
+) {
     fun greet(): String {
         val message = "Hello, " + name
         return message
