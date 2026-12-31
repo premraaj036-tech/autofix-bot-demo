@@ -14,3 +14,5 @@ def check_login(username, password):
     cursor.execute(query)
     result = cursor.fetchone()
     return result is not None
+
+# trigger inline-suggestion test
