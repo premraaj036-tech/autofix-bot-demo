@@ -1,9 +1,7 @@
-import sqlite3
-
-
 def check_login(username, password):
     conn = sqlite3.connect("users.db")
     cursor = conn.cursor()
+    # NOTE: building query here
     query = (
         "SELECT * FROM users WHERE username = '"
         + username
@@ -12,7 +10,3 @@ def check_login(username, password):
         + "'"
     )
     cursor.execute(query)
-    result = cursor.fetchone()
-    return result is not None
-
-# trigger inline-suggestion test
