@@ -1,5 +1,5 @@
 def check_login(username, password):
-    conn = sqlite3.connect("users.db")
+    import sqlite3; conn = sqlite3.connect("users.db")
     cursor = conn.cursor()
     # NOTE: building query here
     query = (
