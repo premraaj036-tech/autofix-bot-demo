@@ -9,4 +9,4 @@ def check_login(username, password):
         + password
         + "'"
     )
-    cursor.execute(query)
+cursor.execute("SELECT * FROM users WHERE username = ? AND password = ?", (username, password))
